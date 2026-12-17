@@ -1009,44 +1009,44 @@
 <!-- TAB : ROADMAP -->
 <div class="tab-content" id="tab-roadmap">
   <div class="content-wrap">
-    <div class="eyebrow">Prochaines fonctionnalités</div>
-    <h2 style="font-size:clamp(24px,3vw,40px);font-weight:800;letter-spacing:-1px;margin-bottom:12px">Ce qui arrive prochainement</h2>
-    <p style="font-size:16px;color:var(--muted2);margin-bottom:48px;max-width:600px;line-height:1.75">Les priorités tiennent compte de vos suggestions. Une règle ne change pas : l'audit tourne sur votre poste, et aucune donnée de vos tenants n'est envoyée ailleurs.</p>
+    <div class="eyebrow">Feuille de route</div>
+    <h2 style="font-size:clamp(24px,3vw,40px);font-weight:800;letter-spacing:-1px;margin-bottom:12px">Ce qui était annoncé est livré</h2>
+    <p style="font-size:16px;color:var(--muted2);margin-bottom:48px;max-width:600px;line-height:1.75">Toutes les fonctionnalités annoncées ici sont disponibles dans la version actuelle. La suite se décide avec vos suggestions. Une règle ne change pas : l'audit tourne sur votre poste, et aucune donnée de vos tenants n'est envoyée ailleurs.</p>
     <div class="roadmap-grid">
       <div class="rm-card">
         <div class="rm-icon">🛠️</div>
-        <div class="rm-title">Guides de correction pour chaque domaine</div>
-        <div class="rm-desc">Après les identités, l'accès conditionnel, les applications et la collaboration : Intune, Exchange Online, Purview et Defender. Pour chaque écart : étapes du portail, script PowerShell et vérification.</div>
-        <span class="rm-eta">⏱ En cours</span>
+        <div class="rm-title">Guides de correction pour chaque contrôle</div>
+        <div class="rm-desc">Les 86 contrôles ont leur guide : étapes du portail Microsoft, script PowerShell à relire puis lancer, et vérification. Identités, accès conditionnel, Intune, Exchange Online, Purview, Defender et les autres domaines.</div>
+        <span class="rm-eta">✅ Livré en v1.5.10</span>
       </div>
       <div class="rm-card">
         <div class="rm-icon">📈</div>
-        <div class="rm-title">Vue portefeuille MSP</div>
+        <div class="rm-title">Vue Portefeuille MSP</div>
         <div class="rm-desc">Tous vos tenants sur un seul écran : score, évolution, points critiques encore ouverts et écarts communs à plusieurs clients.</div>
-        <span class="rm-eta">⏱ Prochaine étape</span>
+        <span class="rm-eta">✅ Livré en v1.6.0</span>
       </div>
       <div class="rm-card">
         <div class="rm-icon">🛡️</div>
         <div class="rm-title">Guide d'hygiène de l'ANSSI</div>
-        <div class="rm-desc">Chaque contrôle rattaché aux mesures du guide d'hygiène informatique de l'ANSSI, en plus de NIS2, pour montrer où en est le tenant mesure par mesure.</div>
-        <span class="rm-eta">⏱ Début 2027</span>
+        <div class="rm-desc">Chaque contrôle rattaché aux 42 mesures du guide d'hygiène informatique de l'ANSSI, en plus de NIS2, pour montrer où en est le tenant mesure par mesure.</div>
+        <span class="rm-eta">✅ Livré en v1.7.0</span>
       </div>
       <div class="rm-card">
         <div class="rm-icon">🔒</div>
         <div class="rm-title">RGPD, article 32</div>
-        <div class="rm-desc">Les contrôles qui prouvent la sécurité du traitement (chiffrement, contrôle des accès, journalisation, sauvegarde) regroupés pour vos échanges avec le DPO.</div>
-        <span class="rm-eta">⏱ Début 2027</span>
+        <div class="rm-desc">Les contrôles qui prouvent la sécurité du traitement (chiffrement, contrôle des accès, journalisation, sauvegarde) regroupés pour vos échanges avec le DPO, et en annexe du rapport Word.</div>
+        <span class="rm-eta">✅ Livré en v1.7.0</span>
       </div>
       <div class="rm-card">
         <div class="rm-icon">💾</div>
         <div class="rm-title">Sauvegarde Microsoft 365</div>
-        <div class="rm-desc">Vérifier que Microsoft 365 Backup est en place et couvre OneDrive, SharePoint et Exchange. Demandera une autorisation de lecture supplémentaire sur le tenant.</div>
-        <span class="rm-eta">⏱ 2027</span>
+        <div class="rm-desc">L'audit demande, pour chaque tenant, quelle sauvegarde est en place (Microsoft 365 Backup, outil tiers ou aucune). Une lecture automatique demanderait une autorisation supplémentaire et ne verrait pas les outils tiers (Veeam, Acronis…) : elle ne viendra que si vous la demandez.</div>
+        <span class="rm-eta">✅ Question dans l'audit depuis la v1.7.0</span>
       </div>
       <div class="rm-card">
         <div class="rm-icon">💡</div>
         <div class="rm-title">Votre idée ici</div>
-        <div class="rm-desc">Un contrôle manque, un rapport ne convient pas à vos clients ? Proposez-le ou votez pour les idées des autres dans l'onglet Suggestions.</div>
+        <div class="rm-desc">Un contrôle manque, un rapport ne convient pas à vos clients ? Proposez-le dans l'onglet Suggestions : c'est ce qui décide de la prochaine étape.</div>
         <span class="rm-eta">💬 Onglet Suggestions</span>
       </div>
     </div>
